@@ -1,6 +1,4 @@
-# Setting up 
-
-let's your environemnt to start developing hpbooks!
+Let's your environment to start developing hpbooks!
 
 first go to your favorite projects folder and run
 
