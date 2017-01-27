@@ -5,7 +5,8 @@ first go to your favorite projects folder and run
 ```
   $ git clone https://github.com/Naggi-Goishi/hpbooks.git
   $ cd hpbooks
-  $ ruby setup.rb
+  $ gem install rake # if you do not have installed rake
+  $ rake setup
   $ ruby hpbooks.rb
 ```
 
