@@ -1,6 +1,7 @@
 1. Make a migration file under db/migrate
-2. Define a Variable, `table_name` in staring and `columns` in hash
-3. Call `DB_Table.new(table_name, columns)`
+2. Require `../db_table` by relative path
+3. Define a Variable, `table_name` in staring and `columns` in hash
+4. Call `DB_Table.new(table_name, columns)`
 
 Example
 ```ruby
